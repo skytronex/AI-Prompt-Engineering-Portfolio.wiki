@@ -29,6 +29,7 @@ This course is designed to equip learners with the practical skills needed to ex
 The repository is organized by module, with each folder containing the relevant assignments, labs, and notes. This wiki will provide a brief summary of the content for each module.
 
 ### [[Module 926: Introduction to AI Prompt Engineering](https://www.google.com/search?q=https://github.com/YourUsername/AI-Prompt-Engineering-Portfolio/tree/main/Module-926-Intro-to-Prompt-Engineering)](https://www.google.com/search?q=https://github.com/YourUsername/AI-Prompt-Engineering-Portfolio/tree/main/Module-926-Intro-to-Prompt-Engineering)
+https://docs.google.com/document/d/1s946MH9TqTt75eLYg7pXVfDSqiCvJYl86llaAbORvL0/edit?usp=sharing
 
 This module introduces the fundamentals of AI prompt engineering, its importance in modern AI applications, and the core concepts of effective prompt design.
 
